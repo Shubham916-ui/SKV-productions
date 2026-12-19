@@ -31,6 +31,10 @@ export default function Navbar() {
 
   return (
     <>
+      <div
+        className={`navbar-blur-bg${scrolled ? " visible" : ""}`}
+        aria-hidden="true"
+      />
       <header className={`navbar-header${scrolled ? " scrolled" : ""}`}>
         <div className="nav-container">
           <Link to="/" className="nav-logo" onClick={closeMenu}>
