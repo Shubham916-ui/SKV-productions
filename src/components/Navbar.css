@@ -6,12 +6,38 @@
   right: 0;
   z-index: 1000;
   padding: 20px 0;
-  transition: padding 0.3s ease;
+  transition: padding 0.32s cubic-bezier(0.16, 1, 0.3, 1);
   pointer-events: none;
+}
+
+/* Subtle top backdrop blur that fades in seamlessly when scrolled */
+.navbar-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  bottom: -18px;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(3, 3, 3, 0.72) 0%,
+    rgba(3, 3, 3, 0.36) 55%,
+    rgba(3, 3, 3, 0) 100%
+  );
+  backdrop-filter: blur(12px) saturate(125%);
+  -webkit-backdrop-filter: blur(12px) saturate(125%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 58%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 58%, transparent 100%);
+  transition: opacity 0.32s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .navbar-header.scrolled {
   padding: 14px 0;
+}
+
+.navbar-header.scrolled::before {
+  opacity: 1;
 }
 
 .nav-container {
@@ -149,6 +175,13 @@
     gap: 10px;
   }
 
+  .navbar-header.scrolled .nav-container {
+    background: rgba(8, 8, 8, 0.72);
+    backdrop-filter: blur(22px) saturate(140%);
+    -webkit-backdrop-filter: blur(22px) saturate(140%);
+    border-color: rgba(255, 255, 255, 0.16);
+  }
+
   .nav-logo {
     display: flex;
     align-items: center;
@@ -210,9 +243,11 @@
 }
 
 .navbar-header.scrolled .nav-capsule {
-  background: rgba(6, 6, 6, 0.96);
-  border-color: rgba(255, 255, 255, 0.18);
-  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.88), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  background: rgba(8, 8, 8, 0.68);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border-color: rgba(255, 255, 255, 0.16);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
 .nav-links {
@@ -285,6 +320,13 @@
   backdrop-filter: blur(12px);
 }
 
+.navbar-header.scrolled .nav-cta-pill {
+  background: rgba(12, 12, 12, 0.62);
+  backdrop-filter: blur(16px) saturate(135%);
+  -webkit-backdrop-filter: blur(16px) saturate(135%);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
 .nav-cta-pill:hover {
   background: #ffffff;
   border-color: #ffffff;
@@ -331,8 +373,9 @@
   position: fixed;
   inset: 0;
   z-index: 999;
-  background: rgba(8, 8, 8, 0.97);
-  backdrop-filter: blur(28px);
+  background: rgba(6, 6, 6, 0.84);
+  backdrop-filter: blur(28px) saturate(135%);
+  -webkit-backdrop-filter: blur(28px) saturate(135%);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -420,6 +463,13 @@
     align-items: center;
     justify-content: space-between;
     gap: 10px;
+  }
+
+  .navbar-header.scrolled .nav-container {
+    background: rgba(8, 8, 8, 0.72);
+    backdrop-filter: blur(22px) saturate(140%);
+    -webkit-backdrop-filter: blur(22px) saturate(140%);
+    border-color: rgba(255, 255, 255, 0.16);
   }
 
   .nav-logo {

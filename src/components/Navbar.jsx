@@ -17,8 +17,9 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 50);
-    window.addEventListener("scroll", onScroll);
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
@@ -77,7 +78,7 @@ export default function Navbar() {
       </header>
 
       {/* Mobile Menu */}
-      <div className={`mobile-overlay${menuOpen ? " open" : ""}`}>
+      <div className={`mobile-overlay${menuOpen ? " open" : ""}`} data-lenis-prevent>
         <ul>
           {navItems.map((item) => (
             <li key={item.to}>
