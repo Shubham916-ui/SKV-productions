@@ -12,8 +12,6 @@ const projects = [
     type: "Web Apps",
     desc: "Full corporate website for Nepal's leading plastic manufacturer — Shree Shyam Polymers Pvt. Ltd. Product showcase, company profile, and inquiry system for HDPE pipes, garbage bags, and mulch films.",
     tags: ["React", "Vite", "Responsive Design", "SEO"],
-    color: "rgba(234,88,12,0.2)",
-    accentColor: "#f97316",
     liveUrl: "https://shyampoly.com",
     isReal: true,
     location: "Nepal",
@@ -32,8 +30,6 @@ const projects = [
       "Corporate Website",
       "Responsive Design",
     ],
-    color: "rgba(59,130,246,0.2)",
-    accentColor: "#3b82f6",
     liveUrl: "https://six-sigma-engineers.vercel.app/",
     isReal: true,
     location: "Lucknow, India",
@@ -46,8 +42,6 @@ const projects = [
     type: "EdTech",
     desc: "Interactive gamified learning platform transforming Class 6–10 school curriculum into legendary quests. Features expert lessons, timed boss quizzes, XP progression system, and real-time Math Duel battles.",
     tags: ["React", "Vite", "Gamification", "EdTech", "Web App"],
-    color: "rgba(147,51,234,0.2)",
-    accentColor: "#a855f7",
     liveUrl: "https://edu-nexus-v2-frontend-5zzz.vercel.app/",
     isReal: true,
     location: "India",
@@ -60,8 +54,6 @@ const projects = [
     type: "Portfolio",
     desc: "Cinematic portfolio for Harsh — Cinematographer & Video Editor with 5+ years of experience in short films, brand commercials, and creative editing.",
     tags: ["React", "Vite", "Dark Mode", "Portfolio"],
-    color: "rgba(236,72,153,0.18)",
-    accentColor: "#ec4899",
     liveUrl: "https://harsh-portfolio-seven-hazel.vercel.app/",
     isReal: true,
     location: "Chandigarh, India",
@@ -74,8 +66,6 @@ const projects = [
     type: "E-Commerce",
     desc: "Responsive e-commerce website designed with a clean shopping experience featuring product listings, promotional sections, and a user-friendly online store interface.",
     tags: ["HTML", "CSS", "JavaScript", "E-Commerce", "Responsive Design"],
-    color: "rgba(245,158,11,0.2)",
-    accentColor: "#f59e0b",
     liveUrl: "https://e-commerce-dummyproject.netlify.app/",
     isReal: true,
     location: "India",
@@ -88,8 +78,6 @@ const projects = [
     type: "Web Apps",
     desc: "Interactive quiz application built with React that provides an engaging experience for users to answer questions and test their knowledge.",
     tags: ["React", "JavaScript", "Quiz App", "Web App"],
-    color: "rgba(14,165,233,0.2)",
-    accentColor: "#0ea5e9",
     liveUrl: "https://quiz-contest-inreact.netlify.app/",
     isReal: true,
     location: "India",
@@ -102,8 +90,6 @@ const projects = [
     type: "Web Apps",
     desc: "Full-stack expense splitting web application built with the MERN stack that helps friends and groups manage shared expenses, split bills, and keep track of who owes what.",
     tags: ["React", "Node.js", "Express", "MongoDB", "MERN", "Web App"],
-    color: "rgba(168,85,247,0.2)",
-    accentColor: "#8b5cf6",
     liveUrl: "https://split-with-friends-sigma.vercel.app/",
     isReal: true,
     location: "India",
@@ -118,8 +104,6 @@ const projects = [
     status: "in-development",
     desc: "Cross-platform mobile application built with React Native and Node.js to provide a smooth service experience with a modern mobile interface and backend integration.",
     tags: ["React Native", "Node.js", "Mobile App", "REST API"],
-    color: "rgba(59,130,246,0.2)",
-    accentColor: "#3b82f6",
     // liveUrl: "https://fix-hub-inky.vercel.app/",
     isReal: false,
     location: "Gorakhpur, India",
@@ -141,8 +125,6 @@ const projects = [
       "Desktop App",
       "EdTech",
     ],
-    color: "rgba(59,130,246,0.2)",
-    accentColor: "#3b82f6",
     // liveUrl: null,
     isReal: false,
     location: "India",
@@ -220,26 +202,12 @@ export default function Work() {
                   key={p.id}
                   className="work-card glass reveal hover-lift real-project"
                 >
-                  <div
-                    className="real-badge"
-                    style={
-                      p.accentColor
-                        ? {
-                            color: p.accentColor,
-                            borderColor: `${p.accentColor}44`,
-                            background: `${p.accentColor}18`,
-                          }
-                        : {}
-                    }
-                  >
-                    <span
-                      className="real-dot"
-                      style={p.accentColor ? { background: p.accentColor } : {}}
-                    />
+                  <div className="real-badge">
+                    <span className="real-dot" />
                     Live Client Project
                   </div>
 
-                  <div className="work-thumb" style={{ background: p.color }}>
+                  <div className="work-thumb">
                     <div className="work-type-badge">{p.type}</div>
                     {p.location && (
                       <div className="work-location-badge">
@@ -250,14 +218,7 @@ export default function Work() {
                       <img src={p.image} alt={p.title} className="work-image" />
                     ) : (
                       <div className="work-mock-ui">
-                        <div
-                          className="mock-top-bar"
-                          style={
-                            p.accentColor
-                              ? { background: `${p.accentColor}44` }
-                              : {}
-                          }
-                        />
+                        <div className="mock-top-bar" />
                         <div className="mock-body">
                           <div className="mock-line long" />
                           <div className="mock-line short" />
@@ -282,22 +243,8 @@ export default function Work() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="live-link"
-                        style={
-                          p.accentColor
-                            ? {
-                                color: p.accentColor,
-                                borderColor: `${p.accentColor}44`,
-                                background: `${p.accentColor}14`,
-                              }
-                            : {}
-                        }
                       >
-                        <span
-                          className="live-link-dot"
-                          style={
-                            p.accentColor ? { background: p.accentColor } : {}
-                          }
-                        />
+                        <span className="live-link-dot" />
                         Visit Live Site ↗
                       </a>
                     )}
@@ -330,7 +277,7 @@ export default function Work() {
                       <span className="coming-soon-dot" />
                       Coming Soon
                     </div>
-                    <div className="work-thumb" style={{ background: p.color }}>
+                    <div className="work-thumb">
                       <div className="work-type-badge">{p.type}</div>
                       {p.location && (
                         <div className="work-location-badge">
@@ -342,20 +289,13 @@ export default function Work() {
                           <img src={p.image} alt={p.title} className="work-image" />
                           <div className="in-dev-overlay">
                             <div className="in-dev-overlay-content">
-                              <span>⚡</span> Coming Soon
+                              <span className="coming-soon-dot" /> Coming Soon
                             </div>
                           </div>
                         </>
                       ) : (
                         <div className="work-mock-ui">
-                          <div
-                            className="mock-top-bar"
-                            style={
-                              p.accentColor
-                                ? { background: `${p.accentColor}44` }
-                                : {}
-                            }
-                          />
+                          <div className="mock-top-bar" />
                           <div className="mock-body">
                             <div className="mock-line long" />
                             <div className="mock-line short" />

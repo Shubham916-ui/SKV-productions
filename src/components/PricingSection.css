@@ -1,4 +1,4 @@
-/* ===== PRICING SECTION STYLES ===== */
+/* ===== PRICING SECTION STYLES (MINIMALIST STUDIO) ===== */
 
 .pricing-section {
   padding: 100px 0 120px;
@@ -7,28 +7,29 @@
 }
 
 .pricing-section.pricing-page-mode {
-  padding-top: 40px;
+  padding-top: 30px;
 }
 
 .pricing-header-block {
   text-align: center;
   max-width: 780px;
-  margin: 0 auto 54px;
+  margin: 0 auto 50px;
 }
 
 .pricing-section-title {
-  font-family: "Outfit", sans-serif;
-  font-size: clamp(32px, 4.2vw, 54px);
-  font-weight: 900;
-  letter-spacing: -1.5px;
-  line-height: 1.15;
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4.2vw, 52px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.09;
   margin-bottom: 16px;
+  color: #ffffff;
 }
 
 .pricing-section-subtitle {
   color: var(--text-muted);
   font-size: 16px;
-  line-height: 1.7;
+  line-height: 1.65;
   max-width: 620px;
   margin: 0 auto 32px;
 }
@@ -39,8 +40,8 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 6px;
+  gap: 6px;
+  padding: 5px;
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-full);
@@ -54,36 +55,38 @@
   border: none;
   background: transparent;
   color: var(--text-muted);
-  font-family: "Outfit", sans-serif;
+  font-family: var(--font-display);
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   cursor: pointer;
-  transition: all 0.25s ease;
+  transition: all 0.22s ease;
 }
 
 .pricing-tab-btn:hover {
-  color: #fff;
+  color: #ffffff;
   background: rgba(255, 255, 255, 0.05);
 }
 
 .pricing-tab-btn.active {
-  color: #070709;
+  color: var(--accent-ink);
   background: #ffffff;
-  box-shadow: 0 4px 14px rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(255, 255, 255, 0.12);
 }
 
 .pricing-page-tabs-wrap {
   display: flex;
   justify-content: center;
-  margin-bottom: 38px;
+  margin-bottom: 40px;
 }
 
 /* Pricing Grid */
 .pricing-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 24px;
-  margin-bottom: 54px;
+  gap: 22px;
+  margin-bottom: 50px;
   align-items: stretch;
 }
 
@@ -96,41 +99,36 @@
 /* Pricing Card Base */
 .pricing-card {
   opacity: 1 !important;
-  padding: 38px 30px;
+  padding: 36px 30px;
   display: flex;
   flex-direction: column;
   position: relative;
-  background: rgba(14, 14, 20, 0.65);
+  background: var(--bg-card);
   border: 1px solid var(--glass-border);
-  border-radius: 20px;
-  transition: border-color 0.3s ease, background 0.3s ease, transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s ease;
+  box-shadow: var(--card-bevel), 0 14px 36px rgba(0, 0, 0, 0.65);
+  border-radius: 16px;
+  transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
   overflow: hidden;
 }
 
 .pricing-card:hover {
-  border-color: rgba(167, 139, 250, 0.3);
-  background: rgba(18, 18, 28, 0.85);
-  transform: translateY(-6px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 25px rgba(167, 139, 250, 0.08);
+  border-color: rgba(255, 255, 255, 0.24);
+  background: var(--bg-card-hover);
+  transform: translateY(-4px);
+  box-shadow: var(--card-bevel-hover), 0 20px 50px rgba(0, 0, 0, 0.8);
 }
 
 /* Featured / Combo Card */
 .pricing-card.featured-plan {
-  background: linear-gradient(
-    180deg,
-    rgba(124, 58, 237, 0.12) 0%,
-    rgba(14, 14, 24, 0.85) 40%,
-    rgba(10, 10, 18, 0.95) 100%
-  );
-  border: 1.5px solid rgba(167, 139, 250, 0.5);
-  box-shadow: 0 16px 40px rgba(124, 58, 237, 0.18), 0 0 30px rgba(167, 139, 250, 0.12);
-  transform: scale(1.02);
+  background: linear-gradient(180deg, #161616 0%, #0d0d0d 100%);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.82), inset 0 1px 0 rgba(255, 255, 255, 0.16);
 }
 
 .pricing-card.featured-plan:hover {
-  border-color: rgba(167, 139, 250, 0.8);
-  box-shadow: 0 24px 50px rgba(124, 58, 237, 0.28), 0 0 45px rgba(167, 139, 250, 0.22);
-  transform: scale(1.02) translateY(-6px);
+  border-color: rgba(255, 255, 255, 0.5);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.88), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  transform: translateY(-5px);
 }
 
 .featured-banner {
@@ -138,19 +136,18 @@
   top: 0;
   left: 0;
   right: 0;
-  background: linear-gradient(90deg, #7c3aed, #a78bfa, #38bdf8);
-  color: #ffffff;
+  background: #ffffff;
+  color: var(--accent-ink);
   padding: 6px 16px;
-  font-family: "Outfit", sans-serif;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
-  box-shadow: 0 2px 10px rgba(124, 58, 237, 0.4);
 }
 
 .featured-plan .plan-header {
@@ -159,36 +156,36 @@
 
 /* Plan Header */
 .plan-header {
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .plan-category-badge {
   display: inline-block;
-  font-family: "Outfit", sans-serif;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.2px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--purple);
-  background: rgba(167, 139, 250, 0.1);
-  border: 1px solid rgba(167, 139, 250, 0.22);
-  padding: 4px 12px;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--glass-border);
+  padding: 4px 11px;
   border-radius: 100px;
   margin-bottom: 12px;
 }
 
 .plan-name {
-  font-family: "Outfit", sans-serif;
-  font-size: 24px;
-  font-weight: 800;
-  letter-spacing: -0.5px;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
   color: #ffffff;
   margin-bottom: 6px;
   line-height: 1.2;
 }
 
 .plan-tagline {
-  font-size: 13px;
+  font-size: 13.5px;
   color: var(--text-muted);
   line-height: 1.5;
   min-height: 40px;
@@ -196,18 +193,18 @@
 
 /* Plan Price */
 .plan-price-wrap {
-  margin-bottom: 24px;
+  margin-bottom: 22px;
 }
 
 .price-starting-label {
   display: block;
-  font-size: 12px;
-  font-weight: 600;
+  font-size: 10.5px;
+  font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.8px;
-  color: var(--sky);
-  margin-bottom: 2px;
-  font-family: "Outfit", sans-serif;
+  letter-spacing: 0.1em;
+  color: var(--text-dim);
+  margin-bottom: 4px;
+  font-family: var(--font-mono);
 }
 
 .price-main {
@@ -217,33 +214,33 @@
 }
 
 .price-value {
-  font-family: "Outfit", sans-serif;
-  font-size: 42px;
-  font-weight: 900;
-  letter-spacing: -1.5px;
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
   color: #ffffff;
   line-height: 1;
 }
 
 .featured-plan .price-value {
-  background: linear-gradient(135deg, #ffffff 30%, #c4b5fd 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #ffffff;
 }
 
 .price-period {
-  font-size: 14px;
+  font-size: 13px;
   color: var(--text-muted);
-  font-weight: 500;
+  font-weight: 400;
+  font-family: var(--font-mono);
 }
 
 /* Combo Breakdown Box */
 .combo-breakdown-box {
-  background: rgba(124, 58, 237, 0.1);
-  border: 1px dashed rgba(167, 139, 250, 0.35);
-  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
   padding: 14px 16px;
-  margin-bottom: 24px;
+  margin-bottom: 22px;
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -259,18 +256,21 @@
 
 .combo-breakdown-row strong {
   color: #ffffff;
-  font-family: "Outfit", sans-serif;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
 }
 
 .combo-breakdown-row.regular-row {
-  padding-top: 4px;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .strikethrough {
   text-decoration: line-through;
-  color: #94a3b8;
-  font-family: "Outfit", sans-serif;
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
 }
 
 .combo-savings-pill {
@@ -280,14 +280,14 @@
   justify-content: center;
   gap: 6px;
   padding: 6px 10px;
-  border-radius: 8px;
-  background: rgba(52, 211, 153, 0.15);
-  border: 1px solid rgba(52, 211, 153, 0.3);
-  color: #34d399;
-  font-family: "Outfit", sans-serif;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.3px;
+  border-radius: 6px;
+  background: var(--emerald-subtle);
+  border: 1px solid var(--emerald-border);
+  color: var(--emerald-text);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
 }
 
 /* Plan Actions */
@@ -295,26 +295,34 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
-  margin-bottom: 24px;
+  margin-bottom: 22px;
 }
 
 .plan-cta-btn {
   width: 100%;
   text-align: center;
   justify-content: center;
-  padding: 13px 20px;
+  padding: 12px 20px;
   font-size: 14px;
-  font-weight: 700;
-  border-radius: 12px;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.22s ease;
+  font-family: var(--font-display);
 }
 
+/* Featured Button */
 .combo-cta-glow {
-  background: linear-gradient(135deg, #7c3aed, #a78bfa) !important;
-  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.4);
+  background: #ffffff !important;
+  color: var(--accent-ink) !important;
+  border: 1px solid #ffffff !important;
+  box-shadow: 0 4px 18px rgba(255, 255, 255, 0.1) !important;
 }
 
 .combo-cta-glow:hover {
-  box-shadow: 0 6px 28px rgba(124, 58, 237, 0.6);
+  background: #e5e5e5 !important;
+  box-shadow: 0 6px 24px rgba(255, 255, 255, 0.18) !important;
+  transform: translateY(-1.5px);
 }
 
 .plan-wa-btn {
@@ -323,27 +331,28 @@
   justify-content: center;
   gap: 8px;
   padding: 10px 16px;
-  border-radius: 12px;
-  background: rgba(37, 211, 102, 0.08);
-  border: 1px solid rgba(37, 211, 102, 0.22);
-  color: #4ade80;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #f0f0f0;
   font-size: 13px;
-  font-weight: 600;
-  font-family: "Outfit", sans-serif;
+  font-weight: 500;
+  font-family: var(--font-display);
   text-decoration: none;
   transition: all 0.2s ease;
 }
 
 .plan-wa-btn:hover {
-  background: rgba(37, 211, 102, 0.18);
-  border-color: rgba(37, 211, 102, 0.45);
+  background: var(--emerald-subtle);
+  border-color: var(--emerald-border);
+  color: var(--emerald-text);
   transform: translateY(-1px);
 }
 
 .plan-divider {
   height: 1px;
   background: var(--glass-border);
-  margin-bottom: 24px;
+  margin-bottom: 22px;
 }
 
 /* Features List */
@@ -352,20 +361,20 @@
 }
 
 .features-label {
-  font-size: 11px;
-  font-weight: 700;
+  font-size: 10.5px;
+  font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 0.12em;
   color: var(--text-dim);
-  font-family: "Outfit", sans-serif;
-  margin-bottom: 14px;
+  font-family: var(--font-mono);
+  margin-bottom: 12px;
 }
 
 .plan-features-list {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 11px;
 }
 
 .plan-feature-item {
@@ -374,27 +383,28 @@
   gap: 10px;
   font-size: 13.5px;
   line-height: 1.5;
-  color: #d1d5db;
+  color: var(--text-secondary);
 }
 
 .feature-check-icon {
-  width: 20px;
-  height: 20px;
+  width: 18px;
+  height: 18px;
   border-radius: 50%;
-  background: rgba(167, 139, 250, 0.12);
-  border: 1px solid rgba(167, 139, 250, 0.25);
-  color: var(--purple);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e5e5e5;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
   margin-top: 1px;
+  font-size: 11px;
 }
 
 .featured-plan .feature-check-icon {
-  background: rgba(52, 211, 153, 0.15);
-  border-color: rgba(52, 211, 153, 0.35);
-  color: #34d399;
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #ffffff;
 }
 
 .feature-text {
@@ -402,7 +412,7 @@
 }
 
 .plan-footnote {
-  margin-top: 18px;
+  margin-top: 16px;
   font-size: 12px;
   color: var(--text-muted);
   font-style: italic;
@@ -413,26 +423,27 @@
 .pricing-trust-banner {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 24px;
-  padding: 32px 36px;
-  border-radius: 20px;
-  margin-bottom: 32px;
-  background: rgba(14, 14, 22, 0.5);
+  gap: 20px;
+  padding: 30px 32px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--glass-border);
 }
 
 .trust-item {
   display: flex;
   align-items: flex-start;
-  gap: 16px;
+  gap: 14px;
 }
 
 .trust-icon-box {
-  width: 46px;
-  height: 46px;
-  border-radius: 12px;
-  background: rgba(167, 139, 250, 0.1);
-  border: 1px solid rgba(167, 139, 250, 0.25);
-  color: var(--purple);
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--glass-border);
+  color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -441,11 +452,12 @@
 
 .trust-item strong {
   display: block;
-  font-family: "Outfit", sans-serif;
-  font-size: 16px;
-  font-weight: 700;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
   color: #ffffff;
-  margin-bottom: 4px;
+  margin-bottom: 3px;
 }
 
 .trust-item p {
@@ -458,25 +470,22 @@
 /* Custom Inquiry Card */
 .pricing-custom-inquiry {
   padding: 36px 40px;
-  border-radius: 20px;
+  border-radius: 18px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 30px;
-  background: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.03) 0%,
-    rgba(167, 139, 250, 0.05) 100%
-  );
+  background: var(--bg-elevated);
   border: 1px solid var(--glass-border);
 }
 
 .inquiry-content h3 {
-  font-family: "Outfit", sans-serif;
-  font-size: 22px;
-  font-weight: 800;
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
   color: #ffffff;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .inquiry-content p {
@@ -508,12 +517,6 @@
     justify-content: center;
     flex-wrap: wrap;
   }
-  .pricing-card.featured-plan {
-    transform: none;
-  }
-  .pricing-card.featured-plan:hover {
-    transform: translateY(-6px);
-  }
 }
 
 @media (max-width: 640px) {
@@ -521,9 +524,9 @@
     padding: 70px 0 90px;
   }
   .pricing-card {
-    padding: 30px 22px;
+    padding: 28px 20px;
   }
   .pricing-trust-banner {
-    padding: 24px 20px;
+    padding: 22px 18px;
   }
 }

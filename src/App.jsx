@@ -1,5 +1,5 @@
 import { Routes, Route, useLocation, Navigate } from "react-router-dom";
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
@@ -11,35 +11,6 @@ import Pricing from "./pages/Pricing";
 import Contact from "./pages/Contact";
 import "./App.css";
 
-function Cursor() {
-  const dotRef = useRef(null);
-  const ringRef = useRef(null);
-
-  useEffect(() => {
-    const isTouch = window.matchMedia("(pointer: coarse)").matches;
-    if (isTouch) return;
-    let rx = 0, ry = 0;
-    const move = (e) => {
-      const x = e.clientX, y = e.clientY;
-      if (dotRef.current) { dotRef.current.style.left = x+"px"; dotRef.current.style.top = y+"px"; }
-      rx += (x - rx) * 0.12;
-      ry += (y - ry) * 0.12;
-      if (ringRef.current) { ringRef.current.style.left = rx+"px"; ringRef.current.style.top = ry+"px"; }
-    };
-    const raf = () => { requestAnimationFrame(raf); };
-    window.addEventListener("mousemove", move);
-    raf();
-    return () => window.removeEventListener("mousemove", move);
-  }, []);
-
-  return (
-    <>
-      <div ref={dotRef} className="cur-dot" />
-      <div ref={ringRef} className="cur-ring" />
-    </>
-  );
-}
-
 function ScrollTop() {
   const { pathname } = useLocation();
   useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
@@ -50,7 +21,6 @@ export default function App() {
   return (
     <>
       <div className="noise" />
-      <Cursor />
       <Navbar />
       <ScrollTop />
       <Routes>

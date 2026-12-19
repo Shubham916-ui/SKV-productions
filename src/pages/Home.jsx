@@ -229,51 +229,51 @@ export default function Home() {
         <div className="hero-visual">
           <div
             ref={cardRef}
-            className="hero-code-card glass"
+            className="hero-showcase-card glass"
             onMouseMove={handleMouseMove}
             onMouseLeave={handleMouseLeave}
           >
-            <div className="code-header">
-              <div className="card-dots">
-                <span className="d r" />
-                <span className="d y" />
-                <span className="d g" />
+            <div className="showcase-header">
+              <div className="showcase-status">
+                <span className="status-live-dot" />
+                <span className="status-live-text">SKV Production Studio</span>
               </div>
-              <span className="code-filename">App.jsx — SKV Studio</span>
+              <span className="showcase-build-tag">Verified Builds</span>
             </div>
-            <pre className="code-body">
-              <code>
-                <span className="c-keyword">import</span> &#123;{" "}
-                <span className="c-func">createDigitalSolution</span> &#125;{" "}
-                <span className="c-keyword">from</span>{" "}
-                <span className="c-string">'@skv/studio'</span>;{"\n\n"}
-                <span className="c-comment">
-                  // Crafting digital excellence across web & mobile
+
+            <div className="showcase-body">
+              <div className="showcase-spotlight">
+                <div className="spotlight-badge">Featured Client Deployment</div>
+                <h3 className="spotlight-title">Shree Shyam Polymers Pvt. Ltd.</h3>
+                <p className="spotlight-desc">Corporate portal & enterprise showcase engineered for Nepal's premier manufacturer.</p>
+                <div className="spotlight-tags">
+                  <span className="spotlight-tag">React / Vite</span>
+                  <span className="spotlight-tag">High Performance</span>
+                  <span className="spotlight-tag">Custom Domain</span>
+                </div>
+              </div>
+
+              <div className="showcase-metrics-grid">
+                <div className="metric-box">
+                  <span className="metric-num">100%</span>
+                  <span className="metric-label">Code Ownership</span>
+                </div>
+                <div className="metric-box">
+                  <span className="metric-num">&lt; 1.2s</span>
+                  <span className="metric-label">Load Speed</span>
+                </div>
+                <div className="metric-box">
+                  <span className="metric-num">99.9%</span>
+                  <span className="metric-label">Uptime Record</span>
+                </div>
+              </div>
+
+              <div className="showcase-footer-status">
+                <span className="footer-status-pill">
+                  <span className="tick-icon">✓</span> Free 1-Yr Hosting & Domain Included
                 </span>
-                {"\n"}
-                <span className="c-keyword">const</span>{" "}
-                <span className="c-var">solution</span> ={" "}
-                <span className="c-func">createDigitalSolution</span>(&#123;{"\n"}
-                {"  "}
-                <span className="c-prop">client</span>:{" "}
-                <span className="c-string">'Your Brand'</span>,{"\n"}
-                {"  "}
-                <span className="c-prop">architecture</span>:{" "}
-                <span className="c-string">'Scalable & Modern'</span>,{"\n"}
-                {"  "}
-                <span className="c-prop">performance</span>:{" "}
-                <span className="c-string">'100/100 Core Vitals'</span>,{"\n"}
-                {"  "}
-                <span className="c-prop">conversion</span>:{" "}
-                <span className="c-string">'High Impact'</span>,{"\n"}
-                &#125;);{"\n\n"}
-                <span className="c-var">solution</span>.
-                <span className="c-func">deploy</span>(&#123;{" "}
-                <span className="c-prop">status</span>:{" "}
-                <span className="c-string">'Live'</span> &#125;);{" "}
-                <span className="c-cursor">|</span>
-              </code>
-            </pre>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -377,10 +377,14 @@ export default function Home() {
                       right: "10px",
                       padding: "4px 10px",
                       borderRadius: "100px",
-                      background: "rgba(6,6,10,0.85)",
-                      fontSize: "11px",
-                      color: "#94a3b8",
-                      fontFamily: "Outfit, sans-serif"
+                      background: "rgba(10,10,10,0.86)",
+                      border: "1px solid rgba(255,255,255,0.12)",
+                      fontSize: "10.5px",
+                      color: "var(--text-secondary)",
+                      fontFamily: "var(--font-mono)",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: "4px"
                     }}
                   >
                     <IconMapPin size={11} /> {p.location}
@@ -388,18 +392,18 @@ export default function Home() {
                 </div>
                 <div
                   style={{
-                    fontSize: "11px",
-                    color: "var(--purple)",
-                    fontFamily: "Outfit, sans-serif",
-                    fontWeight: 700,
+                    fontSize: "10.5px",
+                    color: "var(--text-muted)",
+                    fontFamily: "var(--font-mono)",
+                    fontWeight: 500,
                     textTransform: "uppercase",
-                    letterSpacing: "0.8px",
+                    letterSpacing: "0.1em",
                     marginBottom: "6px"
                   }}
                 >
                   {p.type}
                 </div>
-                <h3 style={{ fontSize: "18px", marginBottom: "8px" }}>{p.title}</h3>
+                <h3 style={{ fontSize: "18px", marginBottom: "8px", color: "#ffffff" }}>{p.title}</h3>
                 <p style={{ fontSize: "14px", color: "var(--text-muted)", marginBottom: "16px" }}>
                   {p.desc}
                 </p>
@@ -412,10 +416,10 @@ export default function Home() {
                     alignItems: "center",
                     gap: "6px",
                     fontSize: "13px",
-                    color: "var(--purple)",
+                    color: "#ffffff",
                     textDecoration: "none",
-                    fontWeight: 600,
-                    fontFamily: "Outfit, sans-serif"
+                    fontWeight: 500,
+                    fontFamily: "var(--font-display)"
                   }}
                 >
                   Visit Live Site ↗
