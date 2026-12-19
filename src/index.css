@@ -88,8 +88,8 @@ body {
 /* ===== GLASS CARD ===== */
 .glass {
   background: var(--glass);
-  backdrop-filter: var(--blur);
   -webkit-backdrop-filter: var(--blur);
+  backdrop-filter: var(--blur);
   border: 1px solid var(--glass-border);
   box-shadow: var(--card-bevel);
   border-radius: var(--radius);
@@ -143,8 +143,8 @@ body {
   gap: 8px;
   padding: 12px 26px;
   background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
   color: #f0f0f0;
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: var(--radius-full);
@@ -175,8 +175,8 @@ body {
   text-transform: uppercase;
   color: #e0e0e0;
   background: rgba(255, 255, 255, 0.055);
-  backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.15);
   padding: 5px 14px;
   border-radius: var(--radius-full);

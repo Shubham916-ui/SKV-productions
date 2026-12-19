@@ -118,8 +118,8 @@
   padding: 8px 18px;
   border-radius: 100px;
   background: rgba(255, 255, 255, 0.04);
-  backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
   border: 1px solid var(--glass-border);
   color: var(--text-muted);
   font-family: var(--font-display);
@@ -176,8 +176,8 @@
   color: #f0f0f0;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  backdrop-filter: blur(12px) saturate(135%);
   -webkit-backdrop-filter: blur(12px) saturate(135%);
+  backdrop-filter: blur(12px) saturate(135%);
 }
 .work-mock-ui {
   padding: 20px;
